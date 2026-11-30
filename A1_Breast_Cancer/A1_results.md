@@ -1,6 +1,6 @@
 # Task A1 — Breast Cancer Diagnosis: Results (all numbers from the executed notebook)
 
-Student: Haris Anjum | Roll No: 70175983 | Section: B | Seed: 42 | Notebook: A1_notebook.ipynb (executed top to bottom, 7 code cells, no errors)
+Student: Haris Anjum | Roll No: 70175982 | Section: B | Seed: 42 | Notebook: A1_notebook.ipynb (executed top to bottom, 7 code cells, no errors)
 
 ## Dataset statistics
 

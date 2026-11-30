@@ -28,10 +28,10 @@ def code(s):
 
 
 md("""# Task A1: Breast Cancer Diagnosis from Cell-Nucleus Measurements
-**Name:** Haris Anjum | **Roll No:** 70175983 | **Section:** B \\
+**Name:** Haris Anjum | **Roll No:** 70175982 | **Section:** B \\
 **Course:** Introduction to Artificial Intelligence (AI-101), Fall 2026 — Department of Intelligent Systems, The University of Lahore \\
 **Instructor:** Dr. Muhammad Awais \\
-**Repository:** AI101-ML-Assignment-70175983 (GitHub)
+**Repository:** AI101-ML-Assignment-70175982 (GitHub)
 
 *Seed fixed to 42 everywhere. Malignant is the positive class (1); benign is 0. The test set is used exactly once, for final evaluation.*""")
 

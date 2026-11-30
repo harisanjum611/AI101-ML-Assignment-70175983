@@ -1,6 +1,6 @@
 # AI-101 Machine Learning Assignment — Three Data Modalities
 
-**Student:** Haris Anjum | **Roll No:** 70175983 | **Section:** B
+**Student:** Haris Anjum | **Roll No:** 70175982 | **Section:** B
 **Course:** Introduction to Artificial Intelligence (AI-101), Fall 2026
 **Instructor:** Dr. Muhammad Awais, Department of Intelligent Systems, The University of Lahore
 
@@ -8,9 +8,9 @@
 
 | Pool | Task | Folder | Notebook | Report |
 |---|---|---|---|---|
-| A — Numerical | A1 Breast Cancer Diagnosis | `A1_Breast_Cancer/` | `A1_notebook.ipynb` | `report/70175983_A1_Report.pdf` |
-| B — Mixed (numerical + text) | B3 Clothing Review Star Ratings | `B3_Clothing_Reviews/` | `B3_notebook.ipynb` | `report/70175983_B3_Report.pdf` |
-| C — Sequence-to-sequence | C1 English→Urdu Translation | `C1_English_Urdu/` | `C1_notebook.ipynb` | `report/70175983_C1_Report.pdf` |
+| A — Numerical | A1 Breast Cancer Diagnosis | `A1_Breast_Cancer/` | `A1_notebook.ipynb` | `report/70175982_A1_Report.pdf` |
+| B — Mixed (numerical + text) | B3 Clothing Review Star Ratings | `B3_Clothing_Reviews/` | `B3_notebook.ipynb` | `report/70175982_B3_Report.pdf` |
+| C — Sequence-to-sequence | C1 English→Urdu Translation | `C1_English_Urdu/` | `C1_notebook.ipynb` | `report/70175982_C1_Report.pdf` |
 
 ## How to run
 
@@ -37,7 +37,7 @@
 ## Repository layout
 
 ```
-AI101-ML-Assignment-70175983/
+AI101-ML-Assignment-70175982/
 ├── README.md
 ├── AI_DISCLOSURE.md
 ├── requirements.txt
@@ -47,7 +47,7 @@ AI101-ML-Assignment-70175983/
 │   ├── A1_results.md / .json    <- numbers used in the report
 │   ├── figures/
 │   ├── data/README.md
-│   └── report/70175983_A1_Report.pdf
+│   └── report/70175982_A1_Report.pdf
 ├── B3_Clothing_Reviews/         <- same layout
 └── C1_English_Urdu/             <- same layout
 ```

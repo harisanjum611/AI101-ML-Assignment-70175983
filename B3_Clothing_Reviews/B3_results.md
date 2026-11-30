@@ -1,6 +1,6 @@
 # B3 — Women's E-Commerce Clothing Reviews: Results
 
-Task B3 (Pool B, mixed numerical + text), UoL AI-101. Seed 42 throughout. All numbers below come from the executed notebook `B3_notebook.ipynb` (results saved in `results_metrics.json`). Dataset: Women's E-Commerce Clothing Reviews (Kaggle nicapotato, CC0), via the public Amazon S3 mirror. Notebook header: Name: Haris Anjum, Roll No: 70175983, Section: B.
+Task B3 (Pool B, mixed numerical + text), UoL AI-101. Seed 42 throughout. All numbers below come from the executed notebook `B3_notebook.ipynb` (results saved in `results_metrics.json`). Dataset: Women's E-Commerce Clothing Reviews (Kaggle nicapotato, CC0), via the public Amazon S3 mirror. Notebook header: Name: Haris Anjum, Roll No: 70175982, Section: B.
 
 ## Dataset statistics
 
