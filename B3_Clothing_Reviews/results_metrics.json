@@ -1,0 +1,692 @@
+{
+  "n_raw": 23486,
+  "n_clean": 22641,
+  "n_dropped_empty_review_text": 845,
+  "rating_counts_clean": {
+    "1": 821,
+    "2": 1549,
+    "3": 2823,
+    "4": 4908,
+    "5": 12540
+  },
+  "rating_pct_clean": {
+    "1": 3.63,
+    "2": 6.84,
+    "3": 12.47,
+    "4": 21.68,
+    "5": 55.39
+  },
+  "missing_pct": {
+    "Title": 13.1,
+    "Review Text": 0.0,
+    "Division Name": 0.06,
+    "Department Name": 0.06,
+    "Class Name": 0.06
+  },
+  "age": {
+    "median": 41.0,
+    "mean": 43.3,
+    "min": 18,
+    "max": 99
+  },
+  "review_length_words": {
+    "median": 62.0,
+    "mean": 63.1
+  },
+  "review_length_median_by_rating": {
+    "1": 60.0,
+    "2": 65.0,
+    "3": 68.0,
+    "4": 67.0,
+    "5": 58.0
+  },
+  "review_length_mean_by_rating": {
+    "1": 61.4,
+    "2": 65.3,
+    "3": 67.6,
+    "4": 66.5,
+    "5": 60.6
+  },
+  "mean_rating_by_department": {
+    "Bottoms": 4.28,
+    "Dresses": 4.14,
+    "Intimate": 4.27,
+    "Jackets": 4.25,
+    "Tops": 4.16,
+    "Trend": 3.84
+  },
+  "split_sizes": {
+    "train": 15848,
+    "val": 3396,
+    "test": 3397
+  },
+  "recommended_ind_vs_rating": {
+    "1": {
+      "not_recommended_pct": 98.2
+    },
+    "2": {
+      "not_recommended_pct": 93.9
+    },
+    "3": {
+      "not_recommended_pct": 58.6
+    },
+    "4": {
+      "not_recommended_pct": 3.3
+    },
+    "5": {
+      "not_recommended_pct": 0.2
+    }
+  },
+  "tfidf_features": 20000,
+  "best_model": "LogReg_balanced",
+  "val_macro_f1": {
+    "LogReg": 0.4124,
+    "LogReg_balanced": 0.4936,
+    "LinearSVC": 0.4483,
+    "LightGBM": 0.4219
+  },
+  "models_test": {
+    "LogReg": {
+      "accuracy": 0.6515,
+      "macro_f1": 0.404,
+      "weighted_f1": 0.6169,
+      "ordinal_mae": 0.4557,
+      "per_class": {
+        "1": {
+          "precision": 0.75,
+          "recall": 0.122,
+          "f1": 0.2098,
+          "support": 123
+        },
+        "2": {
+          "precision": 0.3407,
+          "recall": 0.1336,
+          "f1": 0.192,
+          "support": 232
+        },
+        "3": {
+          "precision": 0.3913,
+          "recall": 0.3821,
+          "f1": 0.3866,
+          "support": 424
+        },
+        "4": {
+          "precision": 0.4592,
+          "recall": 0.3514,
+          "f1": 0.3982,
+          "support": 737
+        },
+        "5": {
+          "precision": 0.7565,
+          "recall": 0.9282,
+          "f1": 0.8336,
+          "support": 1881
+        }
+      },
+      "confusion_matrix": [
+        [
+          15,
+          25,
+          54,
+          6,
+          23
+        ],
+        [
+          3,
+          31,
+          119,
+          39,
+          40
+        ],
+        [
+          2,
+          31,
+          162,
+          133,
+          96
+        ],
+        [
+          0,
+          4,
+          71,
+          259,
+          403
+        ],
+        [
+          0,
+          0,
+          8,
+          127,
+          1746
+        ]
+      ]
+    },
+    "LogReg_balanced": {
+      "accuracy": 0.6347,
+      "macro_f1": 0.4871,
+      "weighted_f1": 0.6443,
+      "ordinal_mae": 0.4501,
+      "per_class": {
+        "1": {
+          "precision": 0.3602,
+          "recall": 0.4715,
+          "f1": 0.4085,
+          "support": 123
+        },
+        "2": {
+          "precision": 0.302,
+          "recall": 0.3319,
+          "f1": 0.3162,
+          "support": 232
+        },
+        "3": {
+          "precision": 0.4065,
+          "recall": 0.4458,
+          "f1": 0.4252,
+          "support": 424
+        },
+        "4": {
+          "precision": 0.4481,
+          "recall": 0.4858,
+          "f1": 0.4661,
+          "support": 737
+        },
+        "5": {
+          "precision": 0.8585,
+          "recall": 0.7836,
+          "f1": 0.8193,
+          "support": 1881
+        }
+      },
+      "confusion_matrix": [
+        [
+          58,
+          38,
+          26,
+          0,
+          1
+        ],
+        [
+          39,
+          77,
+          94,
+          18,
+          4
+        ],
+        [
+          39,
+          88,
+          189,
+          86,
+          22
+        ],
+        [
+          10,
+          35,
+          118,
+          358,
+          216
+        ],
+        [
+          15,
+          17,
+          38,
+          337,
+          1474
+        ]
+      ]
+    },
+    "LinearSVC": {
+      "accuracy": 0.647,
+      "macro_f1": 0.4352,
+      "weighted_f1": 0.6267,
+      "ordinal_mae": 0.4507,
+      "per_class": {
+        "1": {
+          "precision": 0.4333,
+          "recall": 0.2114,
+          "f1": 0.2842,
+          "support": 123
+        },
+        "2": {
+          "precision": 0.329,
+          "recall": 0.2198,
+          "f1": 0.2636,
+          "support": 232
+        },
+        "3": {
+          "precision": 0.3911,
+          "recall": 0.3726,
+          "f1": 0.3816,
+          "support": 424
+        },
+        "4": {
+          "precision": 0.4553,
+          "recall": 0.3799,
+          "f1": 0.4142,
+          "support": 737
+        },
+        "5": {
+          "precision": 0.7781,
+          "recall": 0.8947,
+          "f1": 0.8323,
+          "support": 1881
+        }
+      },
+      "confusion_matrix": [
+        [
+          26,
+          31,
+          45,
+          4,
+          17
+        ],
+        [
+          16,
+          51,
+          104,
+          40,
+          21
+        ],
+        [
+          14,
+          54,
+          158,
+          121,
+          77
+        ],
+        [
+          2,
+          15,
+          75,
+          280,
+          365
+        ],
+        [
+          2,
+          4,
+          22,
+          170,
+          1683
+        ]
+      ]
+    },
+    "LightGBM": {
+      "accuracy": 0.647,
+      "macro_f1": 0.4182,
+      "weighted_f1": 0.6194,
+      "ordinal_mae": 0.4545,
+      "per_class": {
+        "1": {
+          "precision": 0.6538,
+          "recall": 0.1382,
+          "f1": 0.2282,
+          "support": 123
+        },
+        "2": {
+          "precision": 0.3814,
+          "recall": 0.194,
+          "f1": 0.2571,
+          "support": 232
+        },
+        "3": {
+          "precision": 0.399,
+          "recall": 0.3726,
+          "f1": 0.3854,
+          "support": 424
+        },
+        "4": {
+          "precision": 0.4222,
+          "recall": 0.3569,
+          "f1": 0.3868,
+          "support": 737
+        },
+        "5": {
+          "precision": 0.7677,
+          "recall": 0.9117,
+          "f1": 0.8335,
+          "support": 1881
+        }
+      },
+      "confusion_matrix": [
+        [
+          17,
+          31,
+          47,
+          13,
+          15
+        ],
+        [
+          4,
+          45,
+          102,
+          58,
+          23
+        ],
+        [
+          4,
+          32,
+          158,
+          144,
+          86
+        ],
+        [
+          0,
+          9,
+          70,
+          263,
+          395
+        ],
+        [
+          1,
+          1,
+          19,
+          145,
+          1715
+        ]
+      ]
+    }
+  },
+  "ablation": {
+    "structured": {
+      "accuracy": 0.28,
+      "macro_f1": 0.2023,
+      "weighted_f1": 0.3207,
+      "ordinal_mae": 1.4754,
+      "per_class": {
+        "1": {
+          "precision": 0.0424,
+          "recall": 0.1951,
+          "f1": 0.0697,
+          "support": 123
+        },
+        "2": {
+          "precision": 0.0766,
+          "recall": 0.1509,
+          "f1": 0.1016,
+          "support": 232
+        },
+        "3": {
+          "precision": 0.1331,
+          "recall": 0.1745,
+          "f1": 0.151,
+          "support": 424
+        },
+        "4": {
+          "precision": 0.2537,
+          "recall": 0.2782,
+          "f1": 0.2654,
+          "support": 737
+        },
+        "5": {
+          "precision": 0.6069,
+          "recall": 0.3259,
+          "f1": 0.4241,
+          "support": 1881
+        }
+      },
+      "confusion_matrix": [
+        [
+          24,
+          20,
+          19,
+          28,
+          32
+        ],
+        [
+          43,
+          35,
+          39,
+          57,
+          58
+        ],
+        [
+          61,
+          78,
+          74,
+          107,
+          104
+        ],
+        [
+          103,
+          97,
+          129,
+          205,
+          203
+        ],
+        [
+          335,
+          227,
+          295,
+          411,
+          613
+        ]
+      ]
+    },
+    "text": {
+      "accuracy": 0.6332,
+      "macro_f1": 0.485,
+      "weighted_f1": 0.6432,
+      "ordinal_mae": 0.448,
+      "per_class": {
+        "1": {
+          "precision": 0.3724,
+          "recall": 0.439,
+          "f1": 0.403,
+          "support": 123
+        },
+        "2": {
+          "precision": 0.2992,
+          "recall": 0.3405,
+          "f1": 0.3185,
+          "support": 232
+        },
+        "3": {
+          "precision": 0.4017,
+          "recall": 0.4434,
+          "f1": 0.4215,
+          "support": 424
+        },
+        "4": {
+          "precision": 0.4424,
+          "recall": 0.4844,
+          "f1": 0.4624,
+          "support": 737
+        },
+        "5": {
+          "precision": 0.8599,
+          "recall": 0.7831,
+          "f1": 0.8197,
+          "support": 1881
+        }
+      },
+      "confusion_matrix": [
+        [
+          54,
+          40,
+          27,
+          1,
+          1
+        ],
+        [
+          38,
+          79,
+          93,
+          19,
+          3
+        ],
+        [
+          32,
+          91,
+          188,
+          91,
+          22
+        ],
+        [
+          7,
+          36,
+          123,
+          357,
+          214
+        ],
+        [
+          14,
+          18,
+          37,
+          339,
+          1473
+        ]
+      ]
+    },
+    "combined": {
+      "accuracy": 0.6347,
+      "macro_f1": 0.4871,
+      "weighted_f1": 0.6443,
+      "ordinal_mae": 0.4501,
+      "per_class": {
+        "1": {
+          "precision": 0.3602,
+          "recall": 0.4715,
+          "f1": 0.4085,
+          "support": 123
+        },
+        "2": {
+          "precision": 0.302,
+          "recall": 0.3319,
+          "f1": 0.3162,
+          "support": 232
+        },
+        "3": {
+          "precision": 0.4065,
+          "recall": 0.4458,
+          "f1": 0.4252,
+          "support": 424
+        },
+        "4": {
+          "precision": 0.4481,
+          "recall": 0.4858,
+          "f1": 0.4661,
+          "support": 737
+        },
+        "5": {
+          "precision": 0.8585,
+          "recall": 0.7836,
+          "f1": 0.8193,
+          "support": 1881
+        }
+      },
+      "confusion_matrix": [
+        [
+          58,
+          38,
+          26,
+          0,
+          1
+        ],
+        [
+          39,
+          77,
+          94,
+          18,
+          4
+        ],
+        [
+          39,
+          88,
+          189,
+          86,
+          22
+        ],
+        [
+          10,
+          35,
+          118,
+          358,
+          216
+        ],
+        [
+          15,
+          17,
+          38,
+          337,
+          1474
+        ]
+      ]
+    }
+  },
+  "three_class": {
+    "accuracy": 0.8219,
+    "macro_f1": 0.66,
+    "weighted_f1": 0.8345,
+    "per_class": {
+      "0": {
+        "precision": 0.5398,
+        "recall": 0.6113,
+        "f1": 0.5733,
+        "support": 355
+      },
+      "1": {
+        "precision": 0.4152,
+        "recall": 0.566,
+        "f1": 0.479,
+        "support": 424
+      },
+      "2": {
+        "precision": 0.9661,
+        "recall": 0.8919,
+        "f1": 0.9275,
+        "support": 2618
+      }
+    },
+    "confusion_matrix": [
+      [
+        217,
+        122,
+        16
+      ],
+      [
+        118,
+        240,
+        66
+      ],
+      [
+        67,
+        216,
+        2335
+      ]
+    ]
+  },
+  "misclassified": [
+    {
+      "case": "true 5 predicted low",
+      "true": 5,
+      "pred": 1,
+      "age": 35,
+      "division": "General Petite",
+      "department": "Tops",
+      "class": "Sweaters",
+      "text": "So cute These photos do not do the vest any justice. i randomly saw this in the sale section at my local retailer. tried it on and it was super cute, but i did the whole \"walk away, maybe you'll forget about it\" thing. that did not happen. i ran back to retailer on my lunch break the next day, and thank goodness, there was still one left in my size. it actually drapes in a flattering way, and it looks polished. it's so versatile. i would not have looked for this vest based on these photos, but i'm telling y"
+    },
+    {
+      "case": "true 1 predicted high",
+      "true": 1,
+      "pred": 5,
+      "age": 68,
+      "division": "General Petite",
+      "department": "Dresses",
+      "class": "Dresses",
+      "text": "This is an extremely flattering dress. i couldn't resist buying it, even though i didn't come into the store looking for a dressier dress, which i feel this is. once i tried it on, i had to purchase it. its one of those things that i know i won't regret because at some point, an occasion will show up that i'll wear it to. its soft, comfy and flowing and accentuates the body's curves without being too tight or clingy. its a classic!"
+    },
+    {
+      "case": "true 4 predicted 5",
+      "true": 4,
+      "pred": 5,
+      "age": 56,
+      "division": "General",
+      "department": "Dresses",
+      "class": "Dresses",
+      "text": "I'm over 50 and over 150 lbs and love this dress! The large is perfect for me and is just my style - not too baggy but just shapely enough to where to the office with or without leggings, as the fall approaches. i bought the blue; the color is rich and saturated. the material is soft and all around comfortable, which is my number one factor in buying clothes. love its versatility too, since a jacket and scarf can dress it up. shoes also dress up or dress down the dress. all in all a bargain."
+    }
+  ],
+  "elapsed_min": 25.2
+}
