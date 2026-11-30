@@ -1,0 +1,337 @@
+{
+  "dataset": {
+    "n_samples": 569,
+    "n_features": 30,
+    "class_distribution": {
+      "benign (0)": 357,
+      "malignant (1)": 212,
+      "malignant_pct": 37.26
+    },
+    "train_n": 455,
+    "test_n": 114,
+    "train_malignant": 170,
+    "test_malignant": 42,
+    "seed": 42
+  },
+  "corr_pairs_ge_0.90": [
+    [
+      "mean radius",
+      "mean perimeter",
+      0.998
+    ],
+    [
+      "mean radius",
+      "mean area",
+      0.987
+    ],
+    [
+      "mean radius",
+      "worst radius",
+      0.97
+    ],
+    [
+      "mean radius",
+      "worst perimeter",
+      0.965
+    ],
+    [
+      "mean radius",
+      "worst area",
+      0.941
+    ],
+    [
+      "mean texture",
+      "worst texture",
+      0.912
+    ],
+    [
+      "mean perimeter",
+      "mean area",
+      0.987
+    ],
+    [
+      "mean perimeter",
+      "worst radius",
+      0.969
+    ],
+    [
+      "mean perimeter",
+      "worst perimeter",
+      0.97
+    ],
+    [
+      "mean perimeter",
+      "worst area",
+      0.942
+    ],
+    [
+      "mean area",
+      "worst radius",
+      0.963
+    ],
+    [
+      "mean area",
+      "worst perimeter",
+      0.959
+    ],
+    [
+      "mean area",
+      "worst area",
+      0.959
+    ],
+    [
+      "mean concavity",
+      "mean concave points",
+      0.921
+    ],
+    [
+      "mean concave points",
+      "worst concave points",
+      0.91
+    ],
+    [
+      "radius error",
+      "perimeter error",
+      0.973
+    ],
+    [
+      "radius error",
+      "area error",
+      0.952
+    ],
+    [
+      "perimeter error",
+      "area error",
+      0.938
+    ],
+    [
+      "worst radius",
+      "worst perimeter",
+      0.994
+    ],
+    [
+      "worst radius",
+      "worst area",
+      0.984
+    ],
+    [
+      "worst perimeter",
+      "worst area",
+      0.978
+    ]
+  ],
+  "cv_results": {
+    "Logistic Regression": {
+      "best_params": {
+        "clf__C": 1
+      },
+      "cv_f1_mean": 0.964,
+      "cv_f1_std": 0.0207
+    },
+    "SVM (RBF)": {
+      "best_params": {
+        "clf__C": 10,
+        "clf__gamma": "scale"
+      },
+      "cv_f1_mean": 0.9674,
+      "cv_f1_std": 0.0114
+    },
+    "Random Forest": {
+      "best_params": {
+        "clf__max_depth": 5,
+        "clf__min_samples_split": 2,
+        "clf__n_estimators": 100
+      },
+      "cv_f1_mean": 0.9553,
+      "cv_f1_std": 0.0284
+    }
+  },
+  "test_results": [
+    {
+      "model": "Logistic Regression",
+      "accuracy": 0.9649,
+      "precision": 0.975,
+      "recall": 0.9286,
+      "f1": 0.9512,
+      "roc_auc": 0.996,
+      "tn": 71,
+      "fp": 1,
+      "fn": 3,
+      "tp": 39
+    },
+    {
+      "model": "SVM (RBF)",
+      "accuracy": 0.9737,
+      "precision": 1.0,
+      "recall": 0.9286,
+      "f1": 0.963,
+      "roc_auc": 0.9927,
+      "tn": 72,
+      "fp": 0,
+      "fn": 3,
+      "tp": 39
+    },
+    {
+      "model": "Random Forest",
+      "accuracy": 0.9737,
+      "precision": 1.0,
+      "recall": 0.9286,
+      "f1": 0.963,
+      "roc_auc": 0.995,
+      "tn": 72,
+      "fp": 0,
+      "fn": 3,
+      "tp": 39
+    }
+  ],
+  "best_model": "Random Forest",
+  "threshold_study": {
+    "default_0.5": {
+      "threshold": 0.5,
+      "precision": 1.0,
+      "recall": 0.9286,
+      "fn": 3,
+      "fp": 0
+    },
+    "recall_ge_0.95_best_precision": {
+      "threshold": 0.24,
+      "precision": 0.9302,
+      "recall": 0.9524,
+      "fn": 2,
+      "fp": 3
+    }
+  },
+  "correlated_drop": {
+    "kept_n": 21,
+    "dropped_features": [
+      "mean perimeter",
+      "mean area",
+      "mean concave points",
+      "perimeter error",
+      "area error",
+      "worst radius",
+      "worst texture",
+      "worst perimeter",
+      "worst area"
+    ],
+    "reduced_test_results": {
+      "Logistic Regression": {
+        "accuracy": 0.9737,
+        "precision": 1.0,
+        "recall": 0.9286,
+        "f1": 0.963,
+        "roc_auc": 0.9954,
+        "best_params": {
+          "clf__C": 1
+        }
+      },
+      "SVM (RBF)": {
+        "accuracy": 0.9825,
+        "precision": 1.0,
+        "recall": 0.9524,
+        "f1": 0.9756,
+        "roc_auc": 0.996,
+        "best_params": {
+          "clf__C": 10,
+          "clf__gamma": 0.01
+        }
+      },
+      "Random Forest": {
+        "accuracy": 0.9474,
+        "precision": 0.9737,
+        "recall": 0.881,
+        "f1": 0.925,
+        "roc_auc": 0.9921,
+        "best_params": {
+          "clf__max_depth": 5,
+          "clf__min_samples_split": 5,
+          "clf__n_estimators": 200
+        }
+      }
+    }
+  },
+  "top_rf_importances": [
+    {
+      "feature": "worst area",
+      "importance": 0.1529
+    },
+    {
+      "feature": "worst concave points",
+      "importance": 0.1345
+    },
+    {
+      "feature": "worst radius",
+      "importance": 0.1004
+    },
+    {
+      "feature": "worst perimeter",
+      "importance": 0.0876
+    },
+    {
+      "feature": "mean concave points",
+      "importance": 0.0837
+    },
+    {
+      "feature": "mean perimeter",
+      "importance": 0.0775
+    },
+    {
+      "feature": "mean radius",
+      "importance": 0.0594
+    },
+    {
+      "feature": "mean concavity",
+      "importance": 0.0516
+    },
+    {
+      "feature": "mean area",
+      "importance": 0.0449
+    },
+    {
+      "feature": "worst concavity",
+      "importance": 0.0307
+    }
+  ],
+  "top_logreg_coefficients": [
+    {
+      "feature": "worst texture",
+      "coef": 1.434
+    },
+    {
+      "feature": "radius error",
+      "coef": 1.233
+    },
+    {
+      "feature": "worst symmetry",
+      "coef": 1.061
+    },
+    {
+      "feature": "mean concave points",
+      "coef": 0.953
+    },
+    {
+      "feature": "worst concavity",
+      "coef": 0.911
+    },
+    {
+      "feature": "area error",
+      "coef": 0.909
+    },
+    {
+      "feature": "compactness error",
+      "coef": -0.907
+    },
+    {
+      "feature": "worst area",
+      "coef": 0.9
+    },
+    {
+      "feature": "worst radius",
+      "coef": 0.897
+    },
+    {
+      "feature": "mean concavity",
+      "coef": 0.782
+    }
+  ]
+}

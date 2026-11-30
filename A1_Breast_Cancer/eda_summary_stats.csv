@@ -1,0 +1,31 @@
+,mean,std,min,max
+mean radius,14.127,3.524,6.981,28.11
+mean texture,19.29,4.301,9.71,39.28
+mean perimeter,91.969,24.299,43.79,188.5
+mean area,654.889,351.914,143.5,2501.0
+mean smoothness,0.096,0.014,0.053,0.163
+mean compactness,0.104,0.053,0.019,0.345
+mean concavity,0.089,0.08,0.0,0.427
+mean concave points,0.049,0.039,0.0,0.201
+mean symmetry,0.181,0.027,0.106,0.304
+mean fractal dimension,0.063,0.007,0.05,0.097
+radius error,0.405,0.277,0.112,2.873
+texture error,1.217,0.552,0.36,4.885
+perimeter error,2.866,2.022,0.757,21.98
+area error,40.337,45.491,6.802,542.2
+smoothness error,0.007,0.003,0.002,0.031
+compactness error,0.025,0.018,0.002,0.135
+concavity error,0.032,0.03,0.0,0.396
+concave points error,0.012,0.006,0.0,0.053
+symmetry error,0.021,0.008,0.008,0.079
+fractal dimension error,0.004,0.003,0.001,0.03
+worst radius,16.269,4.833,7.93,36.04
+worst texture,25.677,6.146,12.02,49.54
+worst perimeter,107.261,33.603,50.41,251.2
+worst area,880.583,569.357,185.2,4254.0
+worst smoothness,0.132,0.023,0.071,0.223
+worst compactness,0.254,0.157,0.027,1.058
+worst concavity,0.272,0.209,0.0,1.252
+worst concave points,0.115,0.066,0.0,0.291
+worst symmetry,0.29,0.062,0.156,0.664
+worst fractal dimension,0.084,0.018,0.055,0.208
