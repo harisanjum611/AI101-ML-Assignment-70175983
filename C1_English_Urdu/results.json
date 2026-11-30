@@ -1,0 +1,127 @@
+{
+  "task": "C1 English-Urdu NMT (OPUS-100 en-ur)",
+  "seed": 42,
+  "hardware": "CPU-only VM, no GPU, torch threads=2",
+  "cleaning": {
+    "train": {
+      "before": 753913,
+      "empty_removed": 0,
+      "duplicates_removed": 29505,
+      "length_ratio_gt3_removed": 5458,
+      "longer_than_30_tokens_removed": 311721,
+      "target_no_urdu_script_removed": 1274,
+      "after": 405955
+    },
+    "val": {
+      "before": 2000,
+      "empty_removed": 0,
+      "duplicates_removed": 140,
+      "length_ratio_gt3_removed": 50,
+      "longer_than_30_tokens_removed": 524,
+      "target_no_urdu_script_removed": 21,
+      "after": 1265
+    },
+    "test": {
+      "before": 2000,
+      "empty_removed": 0,
+      "duplicates_removed": 129,
+      "length_ratio_gt3_removed": 40,
+      "longer_than_30_tokens_removed": 541,
+      "target_no_urdu_script_removed": 27,
+      "after": 1263
+    }
+  },
+  "train_subset_used": 20000,
+  "cleaned_train_total": 405955,
+  "test_size": 1263,
+  "val_size": 1265,
+  "en_vocab_capped": 5004,
+  "ur_vocab_capped": 5004,
+  "en_word_types_raw": 9374,
+  "ur_word_types_raw": 13703,
+  "train_en_len_mean_median": [
+    15.69,
+    15.0
+  ],
+  "train_ur_len_mean_median": [
+    15.41,
+    15.0
+  ],
+  "test_oov_en": [
+    1167,
+    16518,
+    7.07
+  ],
+  "test_oov_ur": [
+    1815,
+    15945,
+    11.38
+  ],
+  "model": {
+    "type": "GRU encoder-decoder + Bahdanau attention",
+    "emb_dim": 256,
+    "hidden_dim": 256,
+    "params": 4965516,
+    "batch": 64,
+    "lr": 0.001,
+    "teacher_forcing": 0.5,
+    "epochs_run": 1,
+    "train_losses": [
+      5.876
+    ],
+    "val_losses": [
+      5.5503
+    ],
+    "best_val_loss": 5.550348567962646,
+    "training_minutes": 31.5
+  },
+  "results": {
+    "model1_greedy": {
+      "sacrebleu": 0.28,
+      "chrf": 5.11
+    },
+    "model1_beam4": {
+      "sacrebleu": 0.28,
+      "chrf": 5.11
+    },
+    "model2": {
+      "label": "MarianMT opus-mt-en-ur (pretrained, beam k=4)",
+      "marianmt_ok": true,
+      "test_n": 864,
+      "sacrebleu": 24.17,
+      "chrf": 44.61
+    }
+  },
+  "bleu_by_length_bucket": [
+    {
+      "bucket": "1-5",
+      "n": 154,
+      "greedy_bleu": 0.06,
+      "beam4_bleu": 0.06
+    },
+    {
+      "bucket": "6-10",
+      "n": 391,
+      "greedy_bleu": 0.22,
+      "beam4_bleu": 0.22
+    },
+    {
+      "bucket": "11-15",
+      "n": 294,
+      "greedy_bleu": 0.17,
+      "beam4_bleu": 0.17
+    },
+    {
+      "bucket": "16-20",
+      "n": 203,
+      "greedy_bleu": 0.29,
+      "beam4_bleu": 0.29
+    },
+    {
+      "bucket": "21-30",
+      "n": 221,
+      "greedy_bleu": 0.45,
+      "beam4_bleu": 0.45
+    }
+  ]
+}
